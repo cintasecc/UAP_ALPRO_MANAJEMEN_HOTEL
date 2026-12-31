@@ -1,0 +1,25 @@
+id,fullName,email,phone,address,passwordHash,salt,role
+USR-0001,Administrator Hotel,admin@hotel.local,081200000001,Kantor Pusat Hotel,sN3nxQIj72VguB/xoRVpCXolXc9lYxIDIahJFv6W8x4=,tXcYSgTPe6Q9nRlJQSY9vA==,ADMIN
+USR-0002,Rina Wulandari,resepsionis1@hotel.local,081200000002,Malang,Ry0Vcmdi4m2r0LXdyn9f5wfvoRKQhb86//ZvbZezQks=,Md8gDSkqL/yf9lf+952UDQ==,RECEPTIONIST
+USR-0003,Dimas Prasetyo,resepsionis2@hotel.local,081200000003,Malang,JKfJCzYeQVovL1vHf9WWQF2RYckfpZp7mPbWkMvkWEM=,7oOU59nSsxMc6sBKOSWnWw==,RECEPTIONIST
+USR-0004,Budi Santoso,budi.santoso@mail.com,081234000000,"Jl. Mawar No. 1, Malang",iVTrW69ij8zqFUOaPqU9T5zq6fiOzIH+GQlLYT3+kWE=,OA0OiKyM9TNFY1XFC4SyOw==,CUSTOMER
+USR-0005,Siti Aminah,siti.aminah@mail.com,081234001111,"Jl. Mawar No. 2, Surabaya",Q1EPqj5hFG6t1I3lsMof20eqvEWvRzNghoP7/vC5F/k=,kyTxX2ckFiZImfT8fB4o8g==,CUSTOMER
+USR-0006,Agus Setiawan,agus.setiawan@mail.com,081234002222,"Jl. Mawar No. 3, Jakarta",REAM+6wu6GG3vL24tkxSTvzY483kGFHSwKUXLB5mahE=,LXI8ypG1/hB2ngeUC6T4Gg==,CUSTOMER
+USR-0007,Dewi Lestari,dewi.lestari@mail.com,081234003333,"Jl. Mawar No. 4, Bandung",O36MJU2XFVV2hwmTy4CHhCH0+NtpgHrL8OAJxVODu7s=,eysHUHuobQ08/cv/f0Y2fA==,CUSTOMER
+USR-0008,Eko Prasetyo,eko.prasetyo@mail.com,081234004444,"Jl. Mawar No. 5, Yogyakarta",Kw38gWhbwehLOEaKFNk5de0KbJH4mlphIyRrq0NYAOQ=,F6tT5o0HBrr9uZpnD3F5Bg==,CUSTOMER
+USR-0009,Fitri Handayani,fitri.handayani@mail.com,081234005555,"Jl. Mawar No. 6, Semarang",JRvOAWZI7nm3rmRCMuRJGOzm9a7ucbduVa3O/rtiC0Q=,2ThaqxqZeDn+8Pfea3bm+Q==,CUSTOMER
+USR-0010,Gunawan Wibowo,gunawan.wibowo@mail.com,081234006666,"Jl. Mawar No. 7, Denpasar",ybnqC3crIymox3LgeFtepPuiTbpr5fy8+JLLQqbYQ6w=,cpDIik+ChVX938xGHi8tcQ==,CUSTOMER
+USR-0011,Hana Pertiwi,hana.pertiwi@mail.com,081234007777,"Jl. Mawar No. 8, Medan",i1h2G/k/DlbdB523ITjMyYSYIskdPHUsFTjgJo5uShc=,cuYzQb39e/PWrZc9Jx66gQ==,CUSTOMER
+USR-0012,Indra Kusuma,indra.kusuma@mail.com,081234008888,"Jl. Mawar No. 9, Makassar",pDyQrrnL9MZ3g/v48XRRcJ0/U21VwQK5JWeu4lrKmDQ=,ph3omReSDHqLUWJ5ol+q9g==,CUSTOMER
+USR-0013,Joko Susilo,joko.susilo@mail.com,081234009999,"Jl. Mawar No. 10, Batu",ZFsNK5DmmjJf4Okr4VCmL0p+CZMIY7RDZ0LvKteu5Nw=,HfQMDIEf7xkAeZEOGwzVXA==,CUSTOMER
+USR-0014,Kartika Sari,kartika.sari@mail.com,081234011110,"Jl. Mawar No. 11, Malang",AfnBJQw9JExkG6S/aievbyhuwsKInl+GI+gcnlEZTUk=,49UdviALomxJPb8b+P0anw==,CUSTOMER
+USR-0015,Lukman Hakim,lukman.hakim@mail.com,081234012221,"Jl. Mawar No. 12, Surabaya",EApjnKIum2GNUAuB64ysM/fyBLJsWpapC1GNR7/zuJo=,57xpaXAfZQ4Nt1nvKZBMDg==,CUSTOMER
+USR-0016,Maya Anggraini,maya.anggraini@mail.com,081234013332,"Jl. Mawar No. 13, Jakarta",QXjDN8E270l1QB+W3GNO9w5Ct0py0oHtL9haC8SL4SY=,M2z0RJDtfYHz4ZV28CbC6g==,CUSTOMER
+USR-0017,Nanda Pratama,nanda.pratama@mail.com,081234014443,"Jl. Mawar No. 14, Bandung",Cnz+lR9PB447cADF9oevrXCeorjOfHhOnU4mx1jVUs4=,ZhRLsX4Nqa9MvDDJYpLQyA==,CUSTOMER
+USR-0018,Oka Mahendra,oka.mahendra@mail.com,081234015554,"Jl. Mawar No. 15, Yogyakarta",wQeuFI3Ej08M1+Ly82fFLCPv/2HkNS5QGd2MK+xYOmI=,4R6q0Bdle9u1Ucmels9Vtg==,CUSTOMER
+USR-0019,Putri Ayu,putri.ayu@mail.com,081234016665,"Jl. Mawar No. 16, Semarang",Uj3SvqnQ/bKZyPfUYXVaUw05V5m19yS7XYk7TJDd6Ks=,b4xxil5fxpzcjVlonY7AXw==,CUSTOMER
+USR-0020,Rudi Hartono,rudi.hartono@mail.com,081234017776,"Jl. Mawar No. 17, Denpasar",c+8yws56NpSeGQxDZtnEii7R/pI640FWdDIWxWqcASE=,MQH74DDSzytedqPd0Um2Nw==,CUSTOMER
+USR-0021,Sari Rahayu,sari.rahayu@mail.com,081234018887,"Jl. Mawar No. 18, Medan",XmAtj1NlZ0mdEcKYhnYyCTY5YkB0GfsCcveqJkMx1Jk=,wkBvEw3QDX/2LAS3v5SPKw==,CUSTOMER
+USR-0022,Taufik Hidayat,taufik.hidayat@mail.com,081234019998,"Jl. Mawar No. 19, Makassar",o7UIfNpZcZXXxn59LAlvcs5E6pgEuadwj5xkMhxf5tM=,VU5jpca9DhZIPfjYFV+pBQ==,CUSTOMER
+USR-0023,Umi Kalsum,umi.kalsum@mail.com,081234021109,"Jl. Mawar No. 20, Batu",NiTtI4o9yQ83+vL06E7A9eUfxJhK7gF9gAs9iiXLk0U=,MTg3VacNsk8fXpGWuMhakQ==,CUSTOMER
+USR-0024,cinta,cinta@gmail.com,12455012313,jln raya,62cC0JFlwA9JRPnb4c+ez7OmLK77dek+UNXdKmJ+DXc=,x9VF8GUvXClD7tZTu9jvaQ==,CUSTOMER

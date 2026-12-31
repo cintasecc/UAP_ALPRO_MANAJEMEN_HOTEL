@@ -1,0 +1,21 @@
+id,number,type,pricePerNight,capacity,facilities,floor,description,status
+RM-0001,101,STANDARD,350000,2,WiFi;AC;TV,1,Kamar standar nyaman dekat lobby,ACTIVE
+RM-0002,102,STANDARD,350000,2,WiFi;AC;TV,1,Kamar standar nyaman dekat lobby,ACTIVE
+RM-0003,103,STANDARD,375000,2,WiFi;AC;TV,1,Kamar standar nyaman dekat lobby,ACTIVE
+RM-0004,104,STANDARD,375000,3,WiFi;AC;TV,1,Kamar standar nyaman dekat lobby,MAINTENANCE
+RM-0005,105,STANDARD,400000,3,WiFi;AC;TV,1,Kamar standar nyaman dekat lobby,ACTIVE
+RM-0006,201,SUPERIOR,550000,2,WiFi;AC;TV;Minibar,2,Kamar superior dengan area duduk,ACTIVE
+RM-0007,202,SUPERIOR,575000,2,WiFi;AC;TV;Minibar,2,Kamar superior dengan area duduk,ACTIVE
+RM-0008,203,SUPERIOR,600000,3,WiFi;AC;TV;Minibar,2,Kamar superior dengan area duduk,ACTIVE
+RM-0009,204,SUPERIOR,600000,3,WiFi;AC;TV;Minibar,2,Kamar superior dengan area duduk,ACTIVE
+RM-0010,205,SUPERIOR,650000,3,WiFi;AC;TV;Minibar,2,Kamar superior dengan area duduk,ACTIVE
+RM-0011,301,DELUXE,850000,3,WiFi;AC;TV;Minibar;Breakfast;City View,3,Kamar deluxe luas dengan pemandangan kota,ACTIVE
+RM-0012,302,DELUXE,875000,3,WiFi;AC;TV;Minibar;Breakfast;City View,3,Kamar deluxe luas dengan pemandangan kota,ACTIVE
+RM-0013,303,DELUXE,900000,4,WiFi;AC;TV;Minibar;Breakfast;City View,3,Kamar deluxe luas dengan pemandangan kota,ACTIVE
+RM-0014,304,DELUXE,925000,4,WiFi;AC;TV;Minibar;Breakfast;City View,3,Kamar deluxe luas dengan pemandangan kota,ACTIVE
+RM-0015,305,DELUXE,950000,4,WiFi;AC;TV;Minibar;Breakfast;City View,3,Kamar deluxe luas dengan pemandangan kota,MAINTENANCE
+RM-0016,401,SUITE,1500000,4,WiFi;AC;TV;Minibar;Breakfast;Bathtub;Balcony;Kitchenette,4,Suite mewah dengan ruang tamu terpisah,ACTIVE
+RM-0017,402,SUITE,1750000,4,WiFi;AC;TV;Minibar;Breakfast;Bathtub;Balcony;Kitchenette,4,Suite mewah dengan ruang tamu terpisah,ACTIVE
+RM-0018,403,SUITE,2000000,5,WiFi;AC;TV;Minibar;Breakfast;Bathtub;Balcony;Kitchenette,4,Suite mewah dengan ruang tamu terpisah,ACTIVE
+RM-0019,404,SUITE,2250000,5,WiFi;AC;TV;Minibar;Breakfast;Bathtub;Balcony;Kitchenette,4,Suite mewah dengan ruang tamu terpisah,ACTIVE
+RM-0020,405,SUITE,2500000,6,WiFi;AC;TV;Minibar;Breakfast;Bathtub;Balcony;Kitchenette,4,Suite mewah dengan ruang tamu terpisah,ACTIVE

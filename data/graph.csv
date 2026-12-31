@@ -1,0 +1,14 @@
+from,to,weight
+Lobby,Reception,10
+Lobby,Restaurant,25
+Lobby,Elevator,15
+Lobby,Parking Area,40
+Reception,Meeting Room,30
+Restaurant,Swimming Pool,70
+Elevator,Floor 1,5
+Elevator,Floor 2,8
+Elevator,Floor 3,11
+Floor 1,Gym,20
+Floor 2,Swimming Pool,45
+Floor 3,Meeting Room,15
+Parking Area,Elevator,30
